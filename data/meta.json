@@ -7,7 +7,7 @@
  "team": "하나캐피탈 감사팀",
  "news_title": "검사·내부통제 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_audit_daily",
  "send_at": "09:00",
  "web_url": "https://kimwonjin.github.io/audit-daily",
  "hub_url": ""
