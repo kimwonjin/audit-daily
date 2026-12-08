@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
- "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "id": "audit-daily",
+ "name": "감사팀 Daily Newsletter",
+ "cover_word": "AUDIT",
+ "description": "금융당국 검사·제재, 내부통제·소비자보호 규제, 금융사고 소식과 주요 지표를 평일 오전 9시에 정리합니다.",
+ "frequency_label": "평일 오전 9시",
+ "team": "하나캐피탈 감사팀",
+ "news_title": "검사·내부통제 동향",
  "data_tab": false,
  "telegram": "",
- "send_at": "08:00",
- "web_url": "",
+ "send_at": "09:00",
+ "web_url": "https://kimwonjin.github.io/audit-daily",
  "hub_url": ""
 }
